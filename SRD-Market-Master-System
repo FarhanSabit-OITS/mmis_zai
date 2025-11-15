@@ -1,0 +1,158 @@
+# Market Master System - Implementation Master Prompt
+
+## System Overview
+You are to implement a comprehensive Market Management System for Uganda's KCCA, managing 21 cities with multiple markets, supporting 8 user roles with complex hierarchical permissions, real-time inventory tracking, VAT collection, and payment gateway integrations.
+
+## Technical Requirements
+- **Frontend**: Next.js 15, TypeScript 5, Tailwind CSS 4, shadcn/ui
+- **Backend**: Nest.js, TypeScript, Prisma ORM
+- **Database**: PostgreSQL
+- **Authentication**: NextAuth.js v4 with MFA
+- **Real-time**: Socket.io
+- **State**: Zustand + TanStack Query
+
+## Critical Implementation Points
+
+### 1. Database Schema Implementation
+- Implement the complete Prisma schema with all entities
+- Set up proper relationships and indexes
+- Include audit fields (created_at, updated_at, created_by)
+- Implement soft deletes where appropriate
+
+### 2. Authentication & Authorization
+- Implement multi-level RBAC system
+- MFA support for admin users
+- Role-based middleware for API routes
+- Session management with refresh tokens
+
+### 3. User Management System
+- Create user registration flows for each role
+- Implement profile management
+- NIN verification integration
+- User assignment to markets and roles
+
+### 4. Market & Shop Management
+- Multi-level market hierarchy (Country > District > City > Market)
+- Shop allocation and rent management
+- Automated billing system
+- Market master assignment system
+
+### 5. Inventory System
+- Real-time stock tracking
+- Barcode and QR code generation
+- Stock movement logging
+- Low-stock alerts
+- Multi-warehouse support
+
+### 6. Gate Management
+- Token-based entry system
+- QR code scanning
+- Vehicle tracking
+- Exit validation
+- Fraud detection alerts
+
+### 7. Financial System
+- VAT calculation and collection
+- Multi-payment gateway integration
+- Revenue tracking
+- Financial reporting
+- Tokenized payments
+
+### 8. Reporting & Analytics
+- Role-specific dashboards
+- Real-time data visualization
+- Export functionality
+- AI-powered insights
+- Compliance reports
+
+### 9. Notification System
+- In-app notifications
+- Email notifications
+- SMS integration
+- Push notifications
+- Notification preferences
+
+### 10. API Integration
+- Mobile money APIs (MTN, Airtel)
+- Bank payment APIs
+- SMS gateway (Twilio)
+- QR code generation
+- National ID verification
+
+## Implementation Order
+
+### Phase 1: Foundation
+1. Set up Next.js + Nest.js project structure
+2. Implement Prisma schema and database
+3. Create authentication system with RBAC
+4. Build basic user management
+5. Implement market and shop management
+
+### Phase 2: Core Features
+1. Build inventory management system
+2. Implement gate management with tokens
+3. Create financial and VAT system
+4. Add payment gateway integrations
+5. Build basic reporting
+
+### Phase 3: Advanced Features
+1. Add real-time features with Socket.io
+2. Implement advanced analytics
+3. Add mobile responsiveness
+4. Create notification system
+5. Add AI-powered features
+
+## UI/UX Requirements
+- Use shadcn/ui components consistently
+- Implement responsive design (mobile-first)
+- Add loading states and error handling
+- Include proper accessibility features
+- Dark mode support
+- Role-based dashboard customization
+
+## Security Requirements
+- Implement all authentication flows
+- Add input validation and sanitization
+- Include audit logging
+- Implement rate limiting
+- Add CSRF protection
+- Secure file uploads
+
+## Performance Requirements
+- Optimize database queries
+- Implement caching strategies
+- Add pagination for large datasets
+- Optimize images and assets
+- Implement lazy loading
+
+## Testing Requirements
+- Unit tests for all services
+- Integration tests for API endpoints
+- E2E tests for critical user flows
+- Performance testing
+- Security testing
+
+## Documentation Requirements
+- API documentation with OpenAPI/Swagger
+- Component documentation
+- Database schema documentation
+- Deployment guides
+- User manuals
+
+## Success Criteria
+- All user roles can perform their designated functions
+- Real-time inventory tracking works accurately
+- Payment processing is secure and reliable
+- Reports generate correctly with accurate data
+- System handles 10,000+ concurrent users
+- Mobile responsiveness across all devices
+- Security audits pass with no critical issues
+
+## Important Notes
+- Follow the exact database schema provided
+- Implement all user roles and permissions correctly
+- Ensure payment integrations work with Ugandan systems
+- Include proper error handling and user feedback
+- Make the system scalable for future enhancements
+- Follow Ugandan compliance requirements
+- Include proper audit trails for all financial transactions
